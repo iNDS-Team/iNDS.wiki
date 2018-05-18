@@ -67,23 +67,7 @@ Building for iOS
 
 Third Party 
 -----------------
-iEmulators
-This method requires that the uploaded version does not have a revoked certificate.
-- Visit (http://iEmulators.com/) 
-- Go to the "Apps Section" and scroll until you see "iNDS", tap it
-- Tap "Download Page"
-- Tap "iNDS" again.
-- Hit install followed by "Install iNDS"
-- Wait for the app to download fully, do not open it.
-- Go to your Settings app, general, device management (formally profiles) find the profile for iNDS, and accept the profile.
-- Open the iNDS app on your Homescreen and enjoy. 
-
-NOTE: This method is not guaranteed by the developer of this app please do not open issues for it. If the certificate does get revoked and you do not have Dropbox Sync enabled but wish to keep your save files you will have to leave the app UNDELETED until it gets a new certificate. Check weekly or follow iEmulators' twitter.
-
-Build store
-- go to (http://builds.io)
-- create account (this does require a payment to be made)
-- follow build store instructions and download INDS
+*Coming Soon*
 
 Updating
 --------
