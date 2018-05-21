@@ -46,10 +46,16 @@ If all else fails, delete the INDS folder and start over. Git is hard if you don
 
 Alternatively, you could use a GUI Git client, like [Github Desktop](https://desktop.github.com/) - but it wouldn't be the easiest method.
 
+Downloading Cocoapods
+---------------------
+If you have not don't so for any of your other projects, you will need to download Cocoapods by running `sudo gem install cocoapods` in Terminal. You can find more information on the [Cocoapods website](https://guides.cocoapods.org/using/getting-started.html). 
+
+In order to install the Cocoapods dependencies for iNDS, you need to `cd` to the project folder (where you cloned the repository), and run `pod install`. Cocoapods should install and generate the necessary files for you. It will also set up the iNDS.xcworkspace file which we will open instead of iNDS.xcodeproj from now on.
+
 Building for iOS
 -----------------
 
-- Open the iNDS.xcodeproj
+- **IMPORTANT: ** Open the iNDS.xcworkspace and **NOT** iNDS.xcodeproj
 - Open Xcode preferences, and from the Accounts tab, sign in with your developer account.
 - From the project settings, select your Development Team and update the bundle ID to something unique
 
