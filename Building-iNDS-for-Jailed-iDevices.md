@@ -26,7 +26,7 @@ Getting the Source
 
 You should always checkout the latest source code from git so that you benefit from the latest bug fixes and features. You can download from the releases page if you don't want to or can't use Git for whatever reason, but just know that those releases will likely be out of date. Open Terminal and type:
 
-`git clone https://github.com/WilliamLCobb/iNDS.git`
+`git clone https://github.com/iNDS-Team/iNDS.git`
 
 Updating Previous Checkouts
 ---------------------------
