@@ -7,7 +7,7 @@ Contents
     - [Updating Previous Checkouts](#updating-previous-checkouts)
     - [Building for iOS](#building-for-ios)
     - [Updating](#updating)
-    - [Third Party](#third-party-)
+    - [Third Party](#third-party)
 
 Requirements
 ============
