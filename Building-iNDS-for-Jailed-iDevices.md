@@ -73,7 +73,13 @@ Building for iOS
 
 Third Party 
 -----------------
-*Coming Soon*
+### BuildStore
+[![Get on BuildStore!](https://img.shields.io/badge/get-on%20BuildStore-green.svg)](https://builds.io?aid=1025533)
+We now support distribution via BuildStore! In order to download via this method you must:
+1. Go to [https://builds.io](https://builds.io?aid=1025533)
+2. Create account (note: this does require a $11.99/year payment)
+3. Follow BuildStore instructions to download iNDS
+
 
 Updating
 --------
