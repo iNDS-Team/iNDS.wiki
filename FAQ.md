@@ -15,7 +15,7 @@ Q: Are there any other emulators for iOS?
 A: Sure there are LOTS. iNDS is actually built from the base of an older project called either nds4iOS or Nitrogen. Some of the Emulators we would recommend you check out are as follows:
 - GBA4iOS [(Link)](https://bitbucket.org/rileytestut/gba4ios/)
 - GamePlayColor [(Link)](https://gameplaycolor.com)
-- PPSSPP [(Link)] (https://github.com/hrydgard/ppsspp/)
+- PPSSPP [(Link)](https://github.com/hrydgard/ppsspp/)
 - Provenance [(Link)](https://github.com/jasarien/Provenance)
 
 Q: Why isn't there an emulator for XYZ console on iPhone???
