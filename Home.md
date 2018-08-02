@@ -1,9 +1,9 @@
 Welcome to the iNDS Wiki, we're here to help you stay on track with using iNDS on your iDevice whether jailed or jailbroken. Please use the links below to help you get up and running. If you see a question that's unanswered or feel there is a page that need to be made, feel free to add info to the wiki. Please do not be redundant or vulgar.
 
-[Building INDS for Jailed iOS Devices](https://github.com/iNDS-Team/iNDS/wiki/Building-INDS-for-Jailed-iDevices)
+[Building & Installing iNDS for Jailed iOS Devices](https://github.com/iNDS-Team/iNDS/wiki/Building-&-Installing-iNDS-(Jailbroken))
 -----------------------
 
-[Building INDS for Jailbroken iOS Devices](https://github.com/iNDS-Team/iNDS/wiki/Building-&-Installing-iNDS-(Jailbroken))
+[Building & Installing iNDS for Jailbroken iOS Devices](https://github.com/iNDS-Team/iNDS/wiki/Building-&-Installing-iNDS-(Jailbroken))
 -----------------------
 
 [How to Import Roms](https://github.com/iNDS-Team/iNDS/wiki/Importing-Roms)
