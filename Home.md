@@ -3,7 +3,7 @@ Welcome to the iNDS Wiki, we're here to help you stay on track with using iNDS o
 [Building INDS for Jailed iOS Devices](https://github.com/iNDS-Team/iNDS/wiki/Building-INDS-for-Jailed-iDevices)
 -----------------------
 
-[Building INDS for Jailbroken iOS Devices](https://github.com/iNDS-Team/iNDS/wiki/Building-INDS-Jailbroken)
+[Building INDS for Jailbroken iOS Devices](https://github.com/iNDS-Team/iNDS/wiki/Building-&-Installing-iNDS-(Jailbroken))
 -----------------------
 
 [How to Import Roms](https://github.com/iNDS-Team/iNDS/wiki/Importing-Roms)
