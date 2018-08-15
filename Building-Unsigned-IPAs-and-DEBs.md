@@ -1,4 +1,3 @@
-# Building Unsigned IPAs and DEBs
 ## Requirements
 - Xcode
 - macOS
