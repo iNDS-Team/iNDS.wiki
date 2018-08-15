@@ -25,9 +25,10 @@ script in your Terminal. This will generate a IPA file in the `dist` folder.
 To build DEB files easily on macOS, we will use the tool `unipkg`. This is available
 as a Node.js package.
 
-**If you already have Node.js installed**, continue on to the next step.
+Choose one:
+- **If you already have Node.js installed**, ignore this and continue forth.
 
-**If you don't have Node.js installed**, you can install it by running `brew install node`
+- **If you don't have Node.js installed**, you can install it by running `brew install node`
 
 **Now that you have Node.js installed**, you can run `npm install -g unipkg`
 to install `unipkg`.
