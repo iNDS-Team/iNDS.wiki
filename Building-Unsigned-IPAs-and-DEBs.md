@@ -3,8 +3,6 @@
 - macOS
 - Basic knowledge of Terminal
 - [Homebrew](https://brew.sh/)
-- [xcpretty](https://github.com/supermarin/xcpretty)
-- ldid (from Homebrew)
 
 ## Setup
 To build unsigned IPAs and DEBs of iNDS, you should first follow the [Installation Guide for Jailed Devices](https://github.com/iNDS-Team/iNDS/wiki/Building-&-Installing-iNDS-(Jailed)).
