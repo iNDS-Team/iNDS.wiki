@@ -11,13 +11,13 @@ To build unsigned IPAs and DEBs of iNDS, you should first follow the [Installati
 Up until the section labeled `Building for iOS`. This will prepare your build
 environment sufficiently for building distribution versions of iNDS.
 
-After install [Homebrew using the guide on their homepage](https://brew.sh/), you
+After installing [Homebrew using the guide on their homepage](https://brew.sh/), you
 can install `xcpretty` by running `gem install xcpretty`, and `ldid` by running
 `brew install ldid`.
 
 ## Building IPA
 To build an IPA file, `cd` to the iNDS source directory and run the `./genipa.sh`
-script in your Terminal. This will generate a IPA file in the `dist` folder.
+script in your Terminal. This will generate an IPA file in the `dist` folder.
 
 ## Building DEB
 ### Setup
