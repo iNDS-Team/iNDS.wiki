@@ -25,8 +25,14 @@ Getting the Source
 ------------------
 
 You should always checkout the latest source code from git so that you benefit from the latest bug fixes and features. You can download from the releases page if you don't want to or can't use Git for whatever reason, but just know that those releases will likely be out of date. Open Terminal and type:
-
-`git clone https://github.com/iNDS-Team/iNDS.git`
+```
+git clone --recurse-submodules https://github.com/iNDS-Team/iNDS
+```
+or
+```
+git clone --recursive https://github.com/iNDS-Team/iNDS
+```
+on earlier versions of Git.
 
 Updating Previous Checkouts
 ---------------------------
@@ -40,9 +46,10 @@ If you've made changes, git will tell you that your changes would be overwritten
 ```
 git reset --hard HEAD
 git pull origin master
+git submodule update --recursive --remote
 ```
 
-If all else fails, delete the INDS folder and start over. Git is hard if you don't know what you're doing, but cloning from scratch is by far the easiest and fastest option when things go wrong.
+If all else fails, delete the iNDS folder and start over. Git is hard if you don't know what you're doing, but cloning from scratch is by far the easiest and fastest option when things go wrong.
 
 Alternatively, you could use a GUI Git client, like [Github Desktop](https://desktop.github.com/) - but it wouldn't be the easiest method.
 
