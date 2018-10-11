@@ -39,7 +39,7 @@ Updating Previous Checkouts
 
 If you've already cloned the repo and just want to update, run the following command from within the INDS source folder:
 
-`git pull origin master`
+`git pull origin master && git submodule update --recursive --remote`
 
 If you've made changes, git will tell you that your changes would be overwritten by the merge. The easiest way around this is to reset the repo and pull, and then make your changes again, (since the only change you should be making is to the Bundle ID, this shouldn't be an issue).
 
