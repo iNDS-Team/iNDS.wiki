@@ -5,7 +5,7 @@ repository and install iNDS, or search for iNDS in Cydia.
 
 # Option 2: Compile and install iNDS using the Makefile
 
-Clone the iNDS Git repository. You may do this from a Terminal instance with the command `git clone https://github.com/iNDS-Team/iNDS.git`, or from a Git frontend like SourceTree.
+Clone the iNDS Git repository. You may do this from a Terminal instance with the command `git clone --recurse-submodules https://github.com/iNDS-Team/iNDS` or `git clone --recursive https://github.com/iNDS-Team/iNDS`, or from a Git frontend like SourceTree.
 
 If you have not yet opened a Terminal instance, do so now.
 
