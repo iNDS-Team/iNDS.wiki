@@ -91,7 +91,7 @@ We now support distribution via BuildStore! In order to download via this method
 ### Cydia Impactor
 This another helpful way to get iNDS on your Apple tablet/phone!
 Prereqs: 
-- Computer that runs any major OS(Mac, Windows, or Linux.
+- Computer that runs any major OS(Mac, Windows, or Linux).
 - Apple Dev Account(Free or paid, both work just fine)
 - Apple Mobile Device(Phone/iPad)
 - Charging cable for respective device for USB input.
@@ -107,6 +107,8 @@ Prereqs:
 - Note: The free Apple Dev account only allows 7 days of using the app before it is revoked(ie, it crashes),
 but don't worry! Just repeat the steps 2-6 above! Doing so refreshes the 7 day limit
 - All the data is saved as long as you *don't delete the app bc it is crashing*.
+- In terms of updating, when a new release comes out, just download the new IPA file to your phone via Impactor,
+and it will update the app(and keep your data)!
 
 Updating
 --------
