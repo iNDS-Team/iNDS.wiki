@@ -88,6 +88,25 @@ We now support distribution via BuildStore! In order to download via this method
 2. Create account (note: this does require a $11.99/year payment)
 3. Follow BuildStore instructions to download iNDS
 
+### Cydia Impactor
+This another helpful way to get iNDS on your Apple tablet/phone!
+Prereqs: 
+- Computer that runs any major OS(Mac, Windows, or Linux.
+- Apple Dev Account(Free or paid, both work just fine)
+- Apple Mobile Device(Phone/iPad)
+- Charging cable for respective device for USB input.
+
+1. Go to [cydiaimpactor.com](http://www.cydiaimpactor.com/) and download the correct version of the program.
+1.5. Download the most recent iNDS IPA file to your computer
+2. Plug in you device to your computer and make sure it's unlocked.
+3. Launch the Cydia Impactor program.
+4. Your device name should show up inside it.
+5. Go to 'Device', then 'Install Package', and find/select the previously downloaded IPA file.
+6. It will then prompt you to enter your Apple Dev credentials.
+7. If everything works, then the program will load the app to your phone.
+- Note: The free Apple Dev account only allows 7 days of using the app before it is revoked(ie, it crashes),
+but don't worry! Just repeat the steps 2-6 above! Doing so refreshes the 7 day limit
+- All the data is saved as long as you *don't delete the app bc it is crashing*.
 
 Updating
 --------
