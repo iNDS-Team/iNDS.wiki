@@ -1,3 +1,5 @@
+Transferring SAves to DeSmuME can be useful when you want to take advantage of features that are currently not in iNDS or not working as attended.
+
 ## Requirements
 - [DeSmuME 0.9.11](https://desmume.org/)
 
