@@ -11,6 +11,9 @@ Welcome to the iNDS Wiki, we're here to help you stay on track with using iNDS o
 [How to Import Roms](https://github.com/iNDS-Team/iNDS/wiki/Importing-Roms)
 -----------------------
 
+[Transferring Saves to DeSmuME](https://github.com/iNDS-Team/iNDS/wiki/Transferring-Saves-to-DeSmuME)
+-----------------------
+
 [Potential Issues](https://github.com/iNDS-Team/iNDS/wiki/Potential-issues)
 -----------------------
 
