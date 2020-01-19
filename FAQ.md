@@ -1,6 +1,6 @@
 Q: Can I build and install this myself from a computer that is not running OS X?
 
-A: No, it is impossible to build an iOS application from a computer that does not run MacOS X and the latest version of Xcode. However this does not mean it has to be a Mac. You can use other methods to get MacOS X. This could be a Virtual Machine or Mackintosh. We are not going to provide info on how to achieve this, however google is your friend.
+A: No, it is impossible to build an iOS application from a computer that does not run MacOS X and the latest version of Xcode. However this does not mean it has to be a Mac. You can use other methods to get MacOS X. This could be a Virtual Machine or Hackintosh. We are not going to provide info on how to achieve this, however google is your friend.
 
 Q: Can I help make iNDS better?
 
