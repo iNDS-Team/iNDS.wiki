@@ -1,7 +1,7 @@
-# Option 1: Cydia
-If you are jailbroken, you can add the source [https://inds.nerd.net/](https://inds.nerd.net/)
+# Option 1: Cydia or Sileo
+If you are jailbroken, you can add the source [https://inds.nerd.net/](https://inds.nerd.net/) to Cydia or Sileo
 or [click this link to automatically add it to Cydia](cydia://url/https://cydia.saurik.com/api/share#?source=https://inds.nerd.net/). Then you can navigate to the **iNDS Team Official**
-repository and install iNDS, or search for iNDS in Cydia.
+repository and install iNDS, or search for iNDS in Cydia or Sileo.
 
 # Option 2: Compile and install iNDS using the Makefile
 
