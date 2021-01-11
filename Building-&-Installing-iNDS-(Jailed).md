@@ -110,6 +110,24 @@ but don't worry! Just repeat the steps 2-6 above! Doing so refreshes the 7 day l
 - In terms of updating, when a new release comes out, just download the new IPA file to your phone via Impactor,
 and it will update the app(and keep your data)!
 
+### AltStore
+This is the recommended way to get iNDS on your Apple tablet/phone.
+Prereqs:
+- Computer that supports [AltStore](https://altstore.io)
+- Apple Dev Account(Free or paid, both work just fine)
+- Apple Mobile Device running iOS 11 or later(Phone/iPad)
+- Charging cable for respective device for USB input.
+
+1. Download AltServer from [here](https://altstore.io)
+2. Install AltStore on your iDevice via AltServer
+3. Download the latest iNDS IPA from your iPhone, and open in AltStore
+4. Done!
+
+- This has the same 7-day limit issue, but AltStore will automatically refresh it for you, as long as you are in the same Wi-Fi network you used to set it up (or when connected to the computer via USB)
+
+### Other sources
+While other sources may work, they are not recommended as they sometimes contain malware, adware, etc. with them.
+
 Updating
 --------
 
